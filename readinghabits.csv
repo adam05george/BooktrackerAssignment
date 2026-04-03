@@ -1,0 +1,101 @@
+habitID,userID,pagesRead,book,submissionMoment
+1,41,2,"Data Analysis Using R (Low Priced Edition): A Primer for Data Scientist",44965.82608796296
+2,46,107,"Head First Data Analysis: A learner's guide to big numbers, statistics, and good decisions",45153.9390625
+3,25,31,"Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython",45114.08074074074
+4,48,139,"Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython",45243.50038194445
+5,44,22,"Excel Data Analysis For Dummies (For Dummies (Computer/Tech))",44928.922951388886
+6,1,19,"Getting Started with Natural Language Processing",44987.174108796295
+7,13,89,"SQL for Data Analysis: Advanced Techniques for Transforming Data into Insights",45177.88563657407
+8,37,117,"Qualitative Data Analysis: A Methods Sourcebook",45048.89879629629
+9,32,143,"Topological Data Analysis with Applications",44991.38945601852
+10,16,82,"R in Action, Third Edition: Data analysis and graphics with R and Tidyverse",45173.863969907405
+11,7,54,"R in Action, Third Edition: Data analysis and graphics with R and Tidyverse",45182.349328703705
+12,33,18,"SQL for Data Analytics: Perform efficient and fast data analysis with the power of SQL",44970.28380787037
+13,4,133,"Topological Data Analysis with Applications",45031.87688657407
+14,59,83,"Getting Started with Natural Language Processing",45074.690300925926
+15,35,137,"Getting Started with Natural Language Processing",45211.73972222222
+16,6,24,"SQL QuickStart Guide: The Simplified Beginner's Guide to Managing, Analyzing, and Manipulating Data With SQL",45221.06893518518
+17,62,13,"Getting Started with Natural Language Processing",45082.00958333333
+18,2,107,"Python in easy steps",45246.46818287037
+19,51,100,"Think Python: How to Think Like a Computer Scientist",44935.47825231482
+20,10,146,"Quantum Machine Learning and Optimisation in Finance: On the Road to Quantum Advantage",45035.06842592593
+21,2,12,"Python Tricks: A Buffet of Awesome Python Features",45124.37877314815
+22,63,36,"Think Bayes: Bayesian Statistics in Python (O'reilly)",45137.03795138889
+23,34,143,"Think Bayes: Bayesian Statistics in Python (O'reilly)",44985.14630787037
+24,14,62,"Python Data Science Handbook: Essential Tools for Working with Data",45108.297997685186
+25,50,106,"Data Science for Supply Chain Forecasting",45262.21434027778
+26,15,44,"Analyzing Social Networks Using R",45171.31912037037
+27,64,6,"Fluent Python: Clear, Concise, and Effective Programming",45094.813993055555
+28,22,66,"Getting Started with Natural Language Processing",45193.15230324074
+29,36,43,"Boa Vs. Python",44992.50568287037
+30,61,98,"Practical Linear Algebra for Data Science: From Core Concepts to Applications Using Python",44948.013194444444
+31,25,12,"Preparing For A Data Interview: Learn Enough Python For A Project Or An Interview",44981.438784722224
+32,2,48,"Coding Games in Python (Computer Coding for Kids)",45261.84570601852
+33,55,144,"Python for Everybody: Exploring Data in Python 3",45074.08489583333
+34,19,107,"Think Python: How to Think Like a Computer Scientist",45078.97826388889
+35,56,86,"Categorical Data Analysis",45141.34274305555
+36,37,59,"Software Architecture: The Hard Parts: Modern Trade-Off Analyses for Distributed Architectures",45143.94457175926
+37,8,21,"Analyzing Social Networks Using R",44961.44778935185
+38,53,31,"Python for Everybody: Exploring Data in Python 3",44946.26329861111
+39,33,121,"Intro to Python for Computer Science and Data Science: Learning to Program with AI, Big Data and The Cloud",45066.19021990741
+40,44,46,"Practical Linear Algebra for Data Science: From Core Concepts to Applications Using Python",45155.98579861111
+41,47,57,"Thematic Analysis: A Practical Guide",45080.111226851855
+42,59,68,"Statistics and Data Analysis for Financial Engineering: with R examples (Springer Texts in Statistics)",45092.44101851852
+43,62,116,"Analyzing Social Networks Using R",45043.80395833333
+44,51,23,"Think Bayes: Bayesian Statistics in Python (O'reilly)",45046.33453703704
+45,24,10,"Categorical Data Analysis",45224.88359953704
+46,64,85,"Qualitative Data Analysis: A Methods Sourcebook",44948.238969907405
+47,57,38,"Statistical Analysis of Network Data with R (Use R!)",45200.626064814816
+48,1,18,"Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",45100.59695601852
+49,21,38,"Categorical Data Analysis",45229.56328703704
+50,7,25,"Bite-Size Python: An Introduction to Python Programming",45136.72372685185
+51,57,98,"Data Science for Supply Chain Forecasting",45100.85472222222
+52,53,146,"Bite-Size Python: An Introduction to Python Programming",44964.86140046296
+53,38,68,"Topological Data Analysis with Applications",45142.223078703704
+54,64,32,"Topological Data Analysis with Applications",45035.74818287037
+55,65,96,"Qualitative Data Analysis: A Methods Sourcebook",45165.02546296296
+56,25,7,"Topological Data Analysis with Applications",45015.75608796296
+57,22,127,"Bite-Size Python: An Introduction to Python Programming",44993.394791666666
+58,62,83,"Boa Vs. Python",45003.370416666665
+59,64,72,"Time Series Forecasting in Python",45117.19267361111
+60,55,94,"Python in easy steps",44970.46575231481
+61,41,104,"Spatial Analysis with R",44965.922638888886
+62,47,52,"R Graphics Cookbook: Practical Recipes for Visualizing Data",45113.64314814815
+63,31,81,"A History of Data Visualization and Graphic Communication",45182.014340277776
+64,50,136,"Murach's R for Data Analysis",44971.16155092593
+65,42,14,"Topological Data Analysis with Applications",45183.367430555554
+66,10,9,"The Data Lakehouse Architecture",45094.423101851855
+67,14,93,"Topological Data Analysis with Applications",45153.124502314815
+68,12,41,"Boa Vs. Python",45049.4462037037
+69,58,98,"Qualitative Data Analysis: A Methods Sourcebook",45239.24855324074
+70,34,53,"Everyday Adventures with Unruly Data",44941.852314814816
+71,25,19,"Machine Learning: A First Course for Engineers and Scientists",45203.66079861111
+72,30,91,"Python Data Analysis - Second Edition",45129.93067129629
+73,36,106,"Exploratory Data Analysis with MATLAB (Chapman & Hall/CRC Computer Science & Data Analysis)",45217.45788194444
+74,61,104,"Essential R For Data Analysis: Data manipulation and visualization using R for beginning and intermediate users",44934.97615740741
+75,59,120,"R in Action: Data Analysis and Graphics with R",45214.024189814816
+76,61,37,"R in Action: Data Analysis and Graphics with R",45222.52675925926
+77,58,93,"Qualitative Data Analysis: A Methods Sourcebook",45248.726585648146
+78,62,72,"Longitudinal Data Analysis",45233.59150462963
+79,47,87,"Topological Data Analysis with Applications",45019.32612268518
+80,63,143,"Statistical Analysis of Network Data with R (Use R!)",45265.42791666667
+81,19,33,"Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",45112.495844907404
+82,32,4,"Boa Vs. Python",45171.16972222222
+83,12,29,"Designing Cloud Data Platforms",45255.2650462963
+84,20,86,"Multivariate Data Analysis",45024.45931712963
+85,60,41,"Bite-Size Python: An Introduction to Python Programming",45270.68952546296
+86,46,18,"Data Analysis with Python and PySpark",45153.14984953704
+87,46,124,"Boas and Pythons of the World",45030.04224537037
+88,43,117,"Qualitative Data Analysis: A Methods Sourcebook",44956.01834490741
+89,55,21,"Qualitative Data Analysis: A Methods Sourcebook",45208.48473379629
+90,9,150,"Bayesian Data Analysis for the Behavioral and Neural Sciences",44940.99982638889
+91,30,62,"Root Cause Analysis",45215.14954861111
+92,21,138,"Python Crash Course",45024.18821759259
+93,55,44,"The Pythons' Autobiography By The Pythons",45276.08322916667
+94,50,2,"Boa Vs. Python",45045.01648148148
+95,40,100,"Topological Data Analysis with Applications",45052.50865740741
+96,14,75,"Data Analysis with Python and PySpark",44987.873391203706
+97,39,136,"Topological Data Analysis with Applications",45267.365335648145
+98,2,100,"Topological Data Analysis with Applications",45280.141689814816
+99,19,124,"Statistical Analysis of Network Data with R (Use R!)",44958.7349537037
+100,32,95,"Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",45162.3618287037
